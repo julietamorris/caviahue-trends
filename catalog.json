@@ -1,0 +1,842 @@
+{
+ "products": [
+  {
+   "handle": "agua-micelar",
+   "title": "AGUA MICELAR 180",
+   "kind": "limpieza",
+   "actives": [
+    "agua termal",
+    "aloe",
+    "urea"
+   ],
+   "needs": [
+    "hidratacion",
+    "piel sensible",
+    "acne"
+   ],
+   "price": ""
+  },
+  {
+   "handle": "agua-micelar-400ml",
+   "title": "AGUA MICELAR 400",
+   "kind": "limpieza",
+   "actives": [
+    "agua termal",
+    "aloe",
+    "urea"
+   ],
+   "needs": [
+    "hidratacion",
+    "piel sensible",
+    "acne",
+    "luminosidad",
+    "limpieza"
+   ],
+   "price": ""
+  },
+  {
+   "handle": "agua-termal-volcanica",
+   "title": "AGUA TERMAL VOLCANICA",
+   "kind": "agua termal",
+   "actives": [
+    "agua termal",
+    "fango"
+   ],
+   "needs": [
+    "hidratacion",
+    "piel sensible",
+    "acne",
+    "barrera cutanea"
+   ],
+   "price": ""
+  },
+  {
+   "handle": "serum-mineral-face-ah",
+   "title": "BOOSTER MINERAL FACE",
+   "kind": "otro",
+   "actives": [
+    "agua termal",
+    "acido hialuronico",
+    "vitamina c",
+    "vitamina e",
+    "fango"
+   ],
+   "needs": [
+    "arrugas",
+    "hidratacion",
+    "acne",
+    "luminosidad",
+    "firmeza",
+    "barrera cutanea"
+   ],
+   "price": ""
+  },
+  {
+   "handle": "bruma-facial-hidratermal",
+   "title": "Bruma Facial | Hidratermal",
+   "kind": "bruma",
+   "actives": [
+    "agua termal",
+    "acido hialuronico",
+    "niacinamida",
+    "provitamina b5"
+   ],
+   "needs": [
+    "hidratacion"
+   ],
+   "price": ""
+  },
+  {
+   "handle": "cicancalm-crema",
+   "title": "CICANCALM CREMA",
+   "kind": "crema facial",
+   "actives": [
+    "agua termal",
+    "aloe",
+    "urea",
+    "zinc"
+   ],
+   "needs": [
+    "hidratacion",
+    "piel sensible",
+    "barrera cutanea"
+   ],
+   "price": ""
+  },
+  {
+   "handle": "contorno-de-ojos-clasica",
+   "title": "CONTORNO DE OJOS | CLASICA",
+   "kind": "contorno de ojos",
+   "actives": [
+    "agua termal",
+    "acido hialuronico"
+   ],
+   "needs": [
+    "arrugas",
+    "hidratacion",
+    "acne",
+    "firmeza",
+    "ojeras"
+   ],
+   "price": ""
+  },
+  {
+   "handle": "contorno-de-ojos-palta",
+   "title": "Contorno de Ojos Palta",
+   "kind": "contorno de ojos",
+   "actives": [
+    "agua termal",
+    "acido hialuronico",
+    "peptidos",
+    "vitamina e",
+    "cafeina",
+    "palta"
+   ],
+   "needs": [
+    "arrugas",
+    "hidratacion",
+    "piel sensible",
+    "firmeza",
+    "barrera cutanea",
+    "ojeras"
+   ],
+   "price": ""
+  },
+  {
+   "handle": "contorno-de-ojos-vitamina-k3",
+   "title": "CONTORNO DE OJOS VITAMINA K3",
+   "kind": "contorno de ojos",
+   "actives": [
+    "agua termal",
+    "acido hialuronico",
+    "vitamina e",
+    "vitamina k"
+   ],
+   "needs": [
+    "arrugas",
+    "manchas",
+    "hidratacion",
+    "acne",
+    "firmeza",
+    "ojeras"
+   ],
+   "price": ""
+  },
+  {
+   "handle": "crema-antiage-dia",
+   "title": "CREMA ANTIAGE DIA",
+   "kind": "crema facial",
+   "actives": [
+    "agua termal",
+    "acido hialuronico",
+    "vitamina e",
+    "provitamina b5"
+   ],
+   "needs": [
+    "arrugas",
+    "hidratacion",
+    "luminosidad",
+    "firmeza"
+   ],
+   "price": ""
+  },
+  {
+   "handle": "crema-antiage-noche-1",
+   "title": "CREMA ANTIAGE NOCHE",
+   "kind": "crema facial",
+   "actives": [
+    "agua termal",
+    "acido hialuronico",
+    "vitamina e",
+    "provitamina b5"
+   ],
+   "needs": [
+    "arrugas",
+    "hidratacion",
+    "luminosidad",
+    "firmeza"
+   ],
+   "price": ""
+  },
+  {
+   "handle": "crema-de-manos-ps",
+   "title": "CREMA DE MANOS PS",
+   "kind": "manos",
+   "actives": [
+    "agua termal",
+    "manzanilla",
+    "urea"
+   ],
+   "needs": [
+    "hidratacion",
+    "piel sensible",
+    "barrera cutanea",
+    "proteccion solar"
+   ],
+   "price": ""
+  },
+  {
+   "handle": "crema-emoliente-ps",
+   "title": "CREMA EMOLIENTE CORPORAL PS | 490",
+   "kind": "cuerpo",
+   "actives": [
+    "agua termal",
+    "vitamina e",
+    "manzanilla",
+    "urea"
+   ],
+   "needs": [
+    "hidratacion",
+    "piel sensible",
+    "barrera cutanea"
+   ],
+   "price": ""
+  },
+  {
+   "handle": "crema-facial-balansis-derm",
+   "title": "CREMA FACIAL | BALANSIS DERM",
+   "kind": "crema facial",
+   "actives": [
+    "agua termal",
+    "vitamina e",
+    "urea",
+    "cbd"
+   ],
+   "needs": [
+    "hidratacion",
+    "acne",
+    "luminosidad"
+   ],
+   "price": ""
+  },
+  {
+   "handle": "crema-hombre",
+   "title": "CREMA FACIAL HOMBRE | 360",
+   "kind": "crema facial",
+   "actives": [
+    "agua termal",
+    "acido hialuronico",
+    "zinc",
+    "escualano"
+   ],
+   "needs": [
+    "arrugas",
+    "hidratacion",
+    "acne"
+   ],
+   "price": ""
+  },
+  {
+   "handle": "crema-facial-humectante-clasica",
+   "title": "CREMA FACIAL HUMECTANTE | CLASICA",
+   "kind": "crema facial",
+   "actives": [
+    "agua termal",
+    "acido hialuronico",
+    "vitamina e",
+    "aloe"
+   ],
+   "needs": [
+    "arrugas",
+    "hidratacion",
+    "piel sensible",
+    "firmeza"
+   ],
+   "price": ""
+  },
+  {
+   "handle": "crema-facial-humectante-refill-clasica",
+   "title": "CREMA FACIAL HUMECTANTE REFILL | CLÁSICA",
+   "kind": "crema facial",
+   "actives": [
+    "agua termal",
+    "acido hialuronico",
+    "vitamina e",
+    "aloe"
+   ],
+   "needs": [
+    "arrugas",
+    "hidratacion",
+    "piel sensible",
+    "firmeza"
+   ],
+   "price": ""
+  },
+  {
+   "handle": "crema-facial-ps",
+   "title": "CREMA FACIAL PS",
+   "kind": "crema facial",
+   "actives": [
+    "agua termal",
+    "vitamina e",
+    "manzanilla",
+    "urea"
+   ],
+   "needs": [
+    "hidratacion",
+    "piel sensible",
+    "luminosidad"
+   ],
+   "price": ""
+  },
+  {
+   "handle": "espuma-de-limpieza-facial",
+   "title": "ESPUMA DE LIMPIEZA FACIAL",
+   "kind": "limpieza",
+   "actives": [
+    "agua termal",
+    "aloe"
+   ],
+   "needs": [
+    "hidratacion",
+    "piel sensible",
+    "acne",
+    "limpieza"
+   ],
+   "price": ""
+  },
+  {
+   "handle": "fango-termal-volcanico-50g",
+   "title": "FANGO TERMAL VOLCANICO",
+   "kind": "fango",
+   "actives": [
+    "agua termal",
+    "urea",
+    "fango"
+   ],
+   "needs": [
+    "piel sensible",
+    "acne"
+   ],
+   "price": ""
+  },
+  {
+   "handle": "gel-de-limpieza-balansis-derm",
+   "title": "GEL DE LIMPIEZA | BALANSIS DERM",
+   "kind": "limpieza",
+   "actives": [
+    "agua termal",
+    "niacinamida",
+    "vitamina e",
+    "aloe",
+    "cbd",
+    "zinc"
+   ],
+   "needs": [
+    "hidratacion",
+    "acne",
+    "luminosidad"
+   ],
+   "price": ""
+  },
+  {
+   "handle": "gel-hidratante-facial",
+   "title": "GEL HIDRATANTE | Hidratermal",
+   "kind": "crema facial",
+   "actives": [
+    "agua termal",
+    "acido hialuronico",
+    "niacinamida",
+    "provitamina b5",
+    "escualano"
+   ],
+   "needs": [
+    "hidratacion",
+    "piel sensible",
+    "acne",
+    "firmeza"
+   ],
+   "price": ""
+  },
+  {
+   "handle": "kit-antioxidante",
+   "title": "KIT ANTIOXIDANTE",
+   "kind": "kit",
+   "actives": [
+    "vitamina c"
+   ],
+   "needs": [
+    "luminosidad",
+    "proteccion solar"
+   ],
+   "price": ""
+  },
+  {
+   "handle": "kit-calma-y-repara-1",
+   "title": "KIT CALMA Y REPARA",
+   "kind": "kit",
+   "actives": [
+    "agua termal"
+   ],
+   "needs": [
+    "hidratacion",
+    "piel sensible",
+    "barrera cutanea"
+   ],
+   "price": ""
+  },
+  {
+   "handle": "kit-doble-limpieza",
+   "title": "KIT DOBLE LIMPIEZA",
+   "kind": "kit",
+   "actives": [],
+   "needs": [
+    "limpieza"
+   ],
+   "price": ""
+  },
+  {
+   "handle": "kit-hidratacion-mineral",
+   "title": "KIT HIDRATACIÓN MINERAL",
+   "kind": "kit",
+   "actives": [
+    "agua termal",
+    "fango"
+   ],
+   "needs": [
+    "hidratacion",
+    "luminosidad",
+    "barrera cutanea"
+   ],
+   "price": ""
+  },
+  {
+   "handle": "kit-piel-grasa",
+   "title": "KIT PIEL GRASA",
+   "kind": "kit",
+   "actives": [
+    "agua termal",
+    "acido hialuronico",
+    "niacinamida"
+   ],
+   "needs": [
+    "hidratacion",
+    "piel sensible",
+    "acne",
+    "limpieza"
+   ],
+   "price": ""
+  },
+  {
+   "handle": "kit-seborregulador",
+   "title": "KIT SEBORREGULADOR",
+   "kind": "kit",
+   "actives": [],
+   "needs": [
+    "piel sensible",
+    "acne"
+   ],
+   "price": ""
+  },
+  {
+   "handle": "kit-solar",
+   "title": "KIT SOLAR",
+   "kind": "kit",
+   "actives": [
+    "agua termal"
+   ],
+   "needs": [
+    "manchas",
+    "hidratacion",
+    "proteccion solar"
+   ],
+   "price": ""
+  },
+  {
+   "handle": "kit-solar-glow",
+   "title": "KIT SOLAR GLOW",
+   "kind": "kit",
+   "actives": [],
+   "needs": [
+    "hidratacion",
+    "luminosidad",
+    "proteccion solar"
+   ],
+   "price": ""
+  },
+  {
+   "handle": "kit-termal",
+   "title": "KIT TERMAL",
+   "kind": "kit",
+   "actives": [
+    "agua termal",
+    "fango"
+   ],
+   "needs": [
+    "piel sensible",
+    "luminosidad"
+   ],
+   "price": ""
+  },
+  {
+   "handle": "kit-ultrahidratante",
+   "title": "KIT ULTRAHIDRATANTE",
+   "kind": "kit",
+   "actives": [],
+   "needs": [
+    "arrugas",
+    "hidratacion",
+    "firmeza"
+   ],
+   "price": ""
+  },
+  {
+   "handle": "leche-de-limpieza-clasica",
+   "title": "LECHE DE LIMPIEZA",
+   "kind": "limpieza",
+   "actives": [
+    "agua termal",
+    "vitamina e"
+   ],
+   "needs": [
+    "hidratacion",
+    "piel sensible",
+    "limpieza"
+   ],
+   "price": ""
+  },
+  {
+   "handle": "protecto-solar-fps50-familiar",
+   "title": "PROTECTOR SOLAR FPS 50 | FAMILIAR",
+   "kind": "protector solar",
+   "actives": [],
+   "needs": [
+    "hidratacion",
+    "piel sensible",
+    "proteccion solar"
+   ],
+   "price": ""
+  },
+  {
+   "handle": "protector-solar-facial-care-fps50",
+   "title": "PROTECTOR SOLAR FPS 50+ | FACIAL CARE",
+   "kind": "protector solar",
+   "actives": [
+    "acido hialuronico",
+    "niacinamida",
+    "vitamina e",
+    "provitamina b5"
+   ],
+   "needs": [
+    "arrugas",
+    "manchas",
+    "hidratacion",
+    "proteccion solar",
+    "piel madura"
+   ],
+   "price": ""
+  },
+  {
+   "handle": "protector-solar-fps-50-facial-care-glow",
+   "title": "PROTECTOR SOLAR FPS 50+ | FACIAL CARE GLOW",
+   "kind": "protector solar",
+   "actives": [
+    "acido hialuronico",
+    "niacinamida",
+    "vitamina e",
+    "provitamina b5"
+   ],
+   "needs": [
+    "manchas",
+    "hidratacion",
+    "piel sensible",
+    "acne",
+    "luminosidad",
+    "proteccion solar",
+    "piel madura"
+   ],
+   "price": ""
+  },
+  {
+   "handle": "protector-solar-fps-50-gluten-free",
+   "title": "PROTECTOR SOLAR FPS 50+ | GLUTEN FREE",
+   "kind": "protector solar",
+   "actives": [
+    "vitamina e"
+   ],
+   "needs": [
+    "hidratacion",
+    "piel sensible",
+    "barrera cutanea",
+    "proteccion solar",
+    "piel madura"
+   ],
+   "price": ""
+  },
+  {
+   "handle": "protector-solar-fps-70-pediatrico",
+   "title": "PROTECTOR SOLAR FPS 70+ | PEDIATRICO",
+   "kind": "protector solar",
+   "actives": [
+    "vitamina e"
+   ],
+   "needs": [
+    "piel sensible",
+    "proteccion solar"
+   ],
+   "price": ""
+  },
+  {
+   "handle": "rutina-antiacne",
+   "title": "RUTINA ANTIACNE",
+   "kind": "kit",
+   "actives": [
+    "fango"
+   ],
+   "needs": [
+    "acne",
+    "limpieza"
+   ],
+   "price": ""
+  },
+  {
+   "handle": "rutina-antiedad",
+   "title": "RUTINA ANTIEDAD",
+   "kind": "kit",
+   "actives": [
+    "agua termal",
+    "acido hialuronico"
+   ],
+   "needs": [
+    "arrugas",
+    "hidratacion",
+    "luminosidad"
+   ],
+   "price": ""
+  },
+  {
+   "handle": "rutina-completa-caviahue-1",
+   "title": "RUTINA COMPLETA CAVIAHUE",
+   "kind": "kit",
+   "actives": [
+    "agua termal",
+    "vitamina k"
+   ],
+   "needs": [
+    "arrugas",
+    "hidratacion",
+    "luminosidad",
+    "firmeza",
+    "ojeras",
+    "limpieza"
+   ],
+   "price": ""
+  },
+  {
+   "handle": "rutina-cuidado-facial-hombre",
+   "title": "RUTINA CUIDADO FACIAL HOMBRE",
+   "kind": "kit",
+   "actives": [
+    "agua termal"
+   ],
+   "needs": [
+    "arrugas",
+    "hidratacion",
+    "acne"
+   ],
+   "price": ""
+  },
+  {
+   "handle": "rutina-glow",
+   "title": "RUTINA GLOW",
+   "kind": "kit",
+   "actives": [],
+   "needs": [
+    "hidratacion",
+    "luminosidad",
+    "proteccion solar"
+   ],
+   "price": ""
+  },
+  {
+   "handle": "rutina-piel-grasa-1",
+   "title": "RUTINA PIEL GRASA",
+   "kind": "kit",
+   "actives": [],
+   "needs": [
+    "hidratacion",
+    "piel sensible",
+    "acne",
+    "luminosidad"
+   ],
+   "price": ""
+  },
+  {
+   "handle": "rutina-piel-grasa",
+   "title": "RUTINA PIEL GRASA",
+   "kind": "kit",
+   "actives": [
+    "agua termal",
+    "niacinamida"
+   ],
+   "needs": [
+    "piel sensible",
+    "acne",
+    "luminosidad",
+    "limpieza"
+   ],
+   "price": ""
+  },
+  {
+   "handle": "rutina-piel-seca-1",
+   "title": "RUTINA PIEL SECA",
+   "kind": "kit",
+   "actives": [],
+   "needs": [
+    "hidratacion",
+    "piel sensible",
+    "firmeza",
+    "barrera cutanea",
+    "limpieza"
+   ],
+   "price": ""
+  },
+  {
+   "handle": "serum-c-1",
+   "title": "Serum C+ | Vitamina C",
+   "kind": "serum",
+   "actives": [
+    "agua termal",
+    "vitamina c"
+   ],
+   "needs": [
+    "arrugas",
+    "manchas",
+    "luminosidad",
+    "firmeza"
+   ],
+   "price": ""
+  },
+  {
+   "handle": "serum-glow-balansis-derm",
+   "title": "SERUM GLOW | BALANSIS DERM",
+   "kind": "serum",
+   "actives": [
+    "agua termal",
+    "acido hialuronico",
+    "vitamina e",
+    "aloe",
+    "urea",
+    "cbd"
+   ],
+   "needs": [
+    "hidratacion",
+    "acne",
+    "luminosidad"
+   ],
+   "price": ""
+  },
+  {
+   "handle": "serum-h",
+   "title": "SERUM H | Ultra Hydra B5",
+   "kind": "serum",
+   "actives": [
+    "agua termal",
+    "acido hialuronico",
+    "provitamina b5",
+    "fango"
+   ],
+   "needs": [
+    "arrugas",
+    "hidratacion",
+    "piel sensible",
+    "luminosidad"
+   ],
+   "price": ""
+  },
+  {
+   "handle": "serum-nz",
+   "title": "SERUM NZ | Niacinamida",
+   "kind": "serum",
+   "actives": [
+    "agua termal",
+    "niacinamida",
+    "vitamina e",
+    "zinc"
+   ],
+   "needs": [
+    "arrugas",
+    "manchas",
+    "hidratacion",
+    "piel sensible",
+    "acne",
+    "barrera cutanea"
+   ],
+   "price": ""
+  },
+  {
+   "handle": "serum-retinal",
+   "title": "SERUM RETINAL",
+   "kind": "serum",
+   "actives": [
+    "agua termal",
+    "retinal",
+    "retinol",
+    "vitamina e",
+    "centella"
+   ],
+   "needs": [
+    "arrugas",
+    "acne",
+    "luminosidad"
+   ],
+   "price": ""
+  },
+  {
+   "handle": "tonico-hidratante-clasica",
+   "title": "TONICO HIDRATANTE | CLASICA",
+   "kind": "tonico",
+   "actives": [
+    "agua termal",
+    "manzanilla",
+    "urea"
+   ],
+   "needs": [
+    "hidratacion",
+    "piel sensible"
+   ],
+   "price": ""
+  }
+ ],
+ "n": 52
+}

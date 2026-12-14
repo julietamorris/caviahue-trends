@@ -1,0 +1,66 @@
+<!doctype html><html lang="es-AR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Caviahue Trends · Argentina</title>
+<style>
+:root{--bg:#f6f7f5;--card:#fff;--tx:#1d2a26;--mu:#6b7a74;--ln:#e2e7e4;--ac:#2f7d6b;--ac2:#e8f3f0;--bad:#c0504d;--warn:#b7791f}
+@media(prefers-color-scheme:dark){:root{--bg:#121917;--card:#1b2420;--tx:#e6eeea;--mu:#93a39c;--ln:#2a3731;--ac:#5cc3a8;--ac2:#1f3a33;--bad:#e07a76;--warn:#e0b050}}
+*{box-sizing:border-box}body{margin:0;font:15px/1.45 system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:var(--bg);color:var(--tx)}
+header{padding:16px 20px;border-bottom:1px solid var(--ln);background:var(--card)}h1{margin:0;font-size:19px}.sub{color:var(--mu);font-size:13px}
+nav{display:flex;gap:6px;padding:10px 20px;flex-wrap:wrap}nav button{border:1px solid var(--ln);background:var(--card);color:var(--tx);padding:7px 14px;border-radius:20px;cursor:pointer}
+nav button.on{background:var(--ac);color:#fff;border-color:var(--ac)}main{padding:0 20px 40px;max-width:1200px;margin:auto}
+.card{background:var(--card);border:1px solid var(--ln);border-radius:12px;padding:14px;margin-bottom:14px}
+.bar{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:12px}input,select{padding:7px 10px;border:1px solid var(--ln);border-radius:8px;background:var(--card);color:var(--tx)}
+.wrap{overflow-x:auto}table{width:100%;border-collapse:collapse;font-size:14px}th,td{padding:8px;border-bottom:1px solid var(--ln);text-align:left;white-space:nowrap}
+th{color:var(--mu);font-weight:600;font-size:12px}tr.k{cursor:pointer}tr.k:hover{background:var(--ac2)}
+.sc{display:inline-block;height:8px;border-radius:4px;background:var(--ac);vertical-align:middle;margin-right:6px}
+.tag{padding:2px 8px;border-radius:10px;background:var(--ac2);font-size:12px}.up{color:var(--ac)}.dn{color:var(--bad)}.mu{color:var(--mu)}
+.demo{background:var(--warn);color:#fff;padding:6px 20px;text-align:center;font-weight:700}
+.kpi{display:flex;gap:12px;flex-wrap:wrap}.kpi div{flex:1;min-width:140px;background:var(--ac2);border-radius:10px;padding:10px}.kpi b{font-size:22px;display:block}
+h3{margin:.2em 0 .5em}ul{margin:.3em 0;padding-left:20px}.note{font-size:12.5px;color:var(--mu)}svg{width:100%;height:auto}a{color:var(--ac)}
+</style></head><body>
+<div id="demo" class="demo" hidden>DATOS DE PRUEBA · no son reales</div>
+<header><h1>Caviahue Trends · Argentina</h1><div class="sub" id="sub"></div></header>
+<nav id="nav"></nav><main id="m"></main>
+<script id="d" type="application/json">__DATA__</script>
+<script>
+const D=JSON.parse(document.getElementById('d').textContent),A=D.analysis,L=D.listening||{available:false};
+const $=s=>document.querySelector(s),E=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const CAT={A:'Ingredientes',B:'Necesidades',C:'Productos',D:'Tendencias',E:'Marcas',F:'Descubiertas'};
+const TT={viral:'Viral',emergente:'Emergente',consolidada:'Consolidada',estable:'Estable',declive:'En declive',sin_datos:'Sin datos'};
+const pct=v=>v==null?'<span class=mu>n/d</span>':`<span class="${v>=0?'up':'dn'}">${v>=0?'+':''}${v.toFixed(0)}%</span>`;
+$('#sub').textContent=`Datos al ${A.as_of} · ${A.n_with_data}/${A.n_keywords} keywords con datos · solo Argentina`;
+if(A.is_demo)$('#demo').hidden=false;
+const TABS=['Tendencias','Marca','Fuentes','Cómo se calcula'];let tab=0,sel=null,F={q:'',t:'',c:''};
+function nav(){$('#nav').innerHTML=TABS.map((t,i)=>`<button class="${i==tab?'on':''}" onclick="tab=${i};sel=null;draw()">${t}</button>`).join('')}
+function line(h,w=700,ht=170){if(!h||h.length<2)return'<p class=note>Sin histórico suficiente.</p>';const v=h.map(x=>x[1]),mx=Math.max(...v),mn=Math.min(...v),r=mx-mn||1;
+const p=h.map((x,i)=>`${(i/(h.length-1)*(w-50)+40).toFixed(1)},${(ht-22-(x[1]-mn)/r*(ht-40)).toFixed(1)}`).join(' ');
+return`<svg viewBox="0 0 ${w} ${ht}"><polyline points="${p}" fill="none" stroke="var(--ac)" stroke-width="2"/><text x="2" y="14" font-size="11" fill="var(--mu)">${mx.toFixed(0)}</text><text x="2" y="${ht-22}" font-size="11" fill="var(--mu)">${mn.toFixed(0)}</text><text x="40" y="${ht-4}" font-size="11" fill="var(--mu)">${h[0][0]}</text><text x="${w-90}" y="${ht-4}" font-size="11" fill="var(--mu)">${h[h.length-1][0]}</text></svg>`}
+function trends(){let R=A.records.filter(r=>r.status=='ok');
+R=R.filter(r=>(!F.q||r.keyword.includes(F.q.toLowerCase()))&&(!F.c||r.category==F.c)&&(!F.t||(F.t=='comercial'?r.opportunity=='alta':r.trend_type==F.t)));
+if(sel){const r=A.records.find(x=>x.keyword==sel);return detail(r)}
+const cnt=t=>A.records.filter(r=>r.trend_type==t).length;
+return`<div class="kpi">${['viral','emergente','consolidada','declive'].map(t=>`<div><b>${cnt(t)}</b>${TT[t]}</div>`).join('')}<div><b>${A.records.filter(r=>r.opportunity=='alta'&&r.status=='ok').length}</b>Oportunidades comerciales</div></div><br>
+<div class=bar><input placeholder="Buscar keyword" value="${E(F.q)}" oninput="F.q=this.value;draw(1)"><select onchange="F.t=this.value;draw()"><option value="">Todos los tipos</option>${Object.keys(TT).filter(t=>t!='sin_datos'&&t!='estable').map(t=>`<option value="${t}" ${F.t==t?'selected':''}>${TT[t]}</option>`).join('')}<option value="comercial" ${F.t=='comercial'?'selected':''}>Oportunidad comercial</option></select>
+<select onchange="F.c=this.value;draw()"><option value="">Todas las categorías</option>${Object.entries(CAT).map(([k,v])=>`<option value="${k}" ${F.c==k?'selected':''}>${v}</option>`).join('')}</select></div>
+<div class="card wrap"><table><tr><th>Keyword<th>Score<th>Tipo<th>Vs. mes ant.<th>90 días<th>Interanual<th>Volumen / índice<th>Confianza<th>Estacionalidad<th>Actualizado</tr>
+${R.slice(0,150).map(r=>`<tr class=k onclick="sel='${E(r.keyword).replace(/'/g,"\\'")}';draw()"><td><b>${E(r.keyword)}</b> <span class=mu>${CAT[r.category]||''}</span><td><span class=sc style="width:${r.score*0.6}px"></span>${r.score.toFixed(0)}<td><span class=tag>${TT[r.trend_type]}</span><td>${pct(r.growth.mom)}<td>${pct(r.growth.g90)}<td>${pct(r.growth.yoy)}<td>${r.volume!=null?r.volume.toLocaleString('es-AR')+' búsq./mes':(r.index_latest!=null?'índice '+r.index_latest.toFixed(0):'n/d')}<td>${r.confidence}<td>${E(r.seasonality)}<td>${r.last_update}</tr>`).join('')}</table></div><p class=note>Volumen = búsquedas reales/estimadas (Keyword Planner). Índice = popularidad relativa (no es cantidad). Click en una fila para ver el detalle.</p>`}
+function detail(r){const ev=(r.evolution_12m||[]).map(x=>[x.month,x.value]),CH={seo:'SEO y ecommerce',organico:'Contenido orgánico',ads:'Publicidad',email:'Email',comercial:'Oportunidad comercial'};
+return`<p><a href="#" onclick="sel=null;draw();return false">← Volver</a></p><div class=card><h3>${E(r.keyword)} <span class=tag>${TT[r.trend_type]}</span> <span class=tag>Score ${r.score.toFixed(0)}/100</span></h3>
+<div class=note>Base: ${E(r.basis)} · confianza ${r.confidence} · ${E(r.seasonality)} · actualizado ${r.last_update}</div></div>
+<div class=card><h3>Histórico</h3>${line(r.history)}<h3>Últimos 12 meses (promedio mensual)</h3>${line(ev,700,130)}</div>
+<div class=card><h3>Qué hacer</h3>${Object.entries(r.recs||{}).filter(([k,v])=>v.length).map(([k,v])=>`<b>${CH[k]||k}</b><ul>${v.map(s=>`<li>${E(s)}`).join('')}</ul>`).join('')||'<p class=mu>Sin recomendaciones.</p>'}</div>
+<div class=card><h3>Productos relacionados</h3><ul>${r.products.map(p=>`<li>${E(p.title)}`).join('')||'<li class=mu>Ninguno mapeado'}</ul></div>
+<div class=card><h3>Fuentes de esta keyword</h3><table><tr><th>Fuente<th>Métrica<th>Geo<th>Último valor<th>Entra al score</tr>${r.series.map(s=>`<tr><td>${E(s.source)}<td>${s.metric_type}<td>${s.geo=='AR'?'Argentina':'<span class=dn>No segmenta</span>'}<td>${s.latest?.toLocaleString?s.latest.toLocaleString('es-AR'):'n/d'}<td>${s.used_in_score?'Sí':'No'}</tr>`).join('')}</table></div>`}
+function marca(){if(!L.available)return`<div class=card><h3>Social listening de marca</h3><p>Todavía no hay menciones guardadas. Se llena con la recolección diaria (fuente: Google News, edición Argentina).</p></div>`;
+const s=L.sent_30d,tot=L.n_30d||1,mx=Math.max(1,...L.weekly.map(w=>w.positivo+w.neutral+w.negativo)),bw=600/Math.max(1,L.weekly.length);
+const bars=L.weekly.map((w,i)=>{let y=130,o='';[['positivo','var(--ac)'],['neutral','var(--mu)'],['negativo','var(--bad)']].forEach(([k,c])=>{const h=w[k]/mx*110;y-=h;o+=`<rect x="${i*bw+30}" y="${y}" width="${bw-8}" height="${h}" fill="${c}"/>`});return o+`<text x="${i*bw+30}" y="146" font-size="10" fill="var(--mu)">${w.week.slice(5)}</text>`}).join('');
+const sov=Object.entries(L.share_of_voice_30d).sort((a,b)=>b[1]-a[1]);
+return`<div class=card><div class=kpi><div><b>${L.n_30d}</b>menciones (30 días)</div><div><b>${(s.positivo/tot*100).toFixed(0)}%</b>positivas</div><div><b>${(s.negativo/tot*100).toFixed(0)}%</b>negativas</div><div><b>${L.n_total}</b>acumuladas</div></div></div>
+<div class=card><h3>Menciones por semana</h3><svg viewBox="0 0 640 152">${bars}</svg><div class=note>Verde = positivas · gris = neutras · rojo = negativas</div></div>
+<div class=card><h3>Voz de marca (30 días): Caviahue vs. competidores</h3>${sov.map(([b,n])=>`<div>${E(b)} <span class=sc style="width:${n/sov[0][1]*220}px"></span>${n}</div>`).join('')}</div>
+<div class="card wrap"><h3>Últimas menciones</h3><table><tr><th>Fecha<th>Medio<th>Nota<th>Tono</tr>${L.latest.map(m=>`<tr><td>${m.date}<td>${E(m.source)}<td style="white-space:normal"><a href="${E(m.link)}" target="_blank" rel="noopener">${E(m.title)}</a><td>${m.sentiment}</tr>`).join('')}</table></div>
+<p class=note>Alcance: notas de medios y blogs vía Google News (edición Argentina; prioriza pero no garantiza fuentes argentinas). No incluye comentarios de Instagram/TikTok ni reseñas privadas. El tono se estima con un diccionario de palabras: es orientativo y puede equivocarse (ironía, contexto).</p>`}
+function fuentes(){const h=Object.entries(D.health||{});return`<div class="card wrap"><h3>Estado de las fuentes</h3><table><tr><th>Fuente<th>Último estado<th>Último dato OK<th>Detalle</tr>${h.map(([k,v])=>`<tr><td>${E(k)}<td>${v.stale?'<span class=dn>sin datos recientes</span>':E(v.last_status)}<td>${v.last_ok?v.last_ok.slice(0,10):'nunca'}<td style="white-space:normal">${E((v.last_message||'').slice(0,140))}</tr>`).join('')||'<tr><td colspan=4 class=mu>Todavía no hay corridas registradas.'}</table></div><div class=card><h3>Limitaciones</h3><ul>${(D.limitations||[]).map(x=>`<li>${E(x)}`).join('')}</ul></div>`}
+function metodo(){const w=A.weights;return`<div class=card><h3>Score de oportunidad (0–100)</h3><p>Combina crecimiento, volumen, relevancia para la marca, potencial comercial, novedad, persistencia y saturación. Pesos actuales:</p><ul>${Object.entries(w).map(([k,v])=>`<li>${k}: ${v}`).join('')}</ul><p class=note>Detalle completo de fórmulas y umbrales de cada tipo de tendencia en docs/SCORING.md.</p></div>`}
+function draw(keep){nav();const f=document.activeElement&&document.activeElement.tagName=='INPUT';$('#m').innerHTML=[trends,marca,fuentes,metodo][tab]();if(keep){const i=$('input');if(i){i.focus();i.setSelectionRange(i.value.length,i.value.length)}}}
+draw();
+</script></body></html>
