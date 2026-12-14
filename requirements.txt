@@ -1,0 +1,6 @@
+requests>=2.31
+PyYAML>=6.0
+pytrends>=4.9.2
+google-ads>=24.0.0
+google-analytics-data>=0.18.0
+pytest>=8.0
