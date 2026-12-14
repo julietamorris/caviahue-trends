@@ -1,0 +1,87 @@
+# ===== Configuración general =====
+brand: "Cremas Caviahue"
+geo: AR                      # SOLO Argentina. No cambiar.
+language: es
+timezone: America/Argentina/Buenos_Aires
+dashboard_url: ""            # completar con la URL privada de Cloudflare Pages
+data_dir: data
+site_dir: site
+
+email:
+  to: "julieta.morris@labcopahue.com"
+  smtp_host: smtp.gmail.com
+  smtp_port: 465
+  # El usuario y la contraseña de aplicación van como secrets: SMTP_USER y SMTP_PASSWORD
+  from_name: "Caviahue Trends"
+  # resend_from: "trends@tudominio.com"   # solo si algún día verificás un dominio en Resend
+  subject_prefix: "[Caviahue Trends]"
+
+# Frecuencias: daily / midweek (jueves) / weekly (lunes) / monthly (primer lunes)
+sources:
+  google_trends_daily:   {enabled: true,  top_keywords: 30}
+  google_trends_weekly:  {enabled: true}
+  autocomplete:          {enabled: true,  max_seeds: 40}
+  keyword_planner:       {enabled: true}
+  pinterest:             {enabled: true,  region: AR, interests: beauty}
+  tiktok:                {enabled: true,  actor: "webdata_labs~tiktok-hashtag-trends-scraper", country: AR, period: "30", max_results: 150}
+  youtube:               {enabled: true,  keywords_per_day: 20}
+  instagram:             {enabled: true}
+  ga4:                   {enabled: true}
+  brand_listening:       {enabled: true, days: 30}   # social listening de marca (Google News AR, sin credenciales)
+  pharmacies:            {enabled: false}   # exploratorio: ver docs/SOURCES.md
+
+trends:
+  anchor: "crema facial"      # ancla: el índice es kw/ancla*100 en cada fecha, comparable entre lotes y corridas
+  batch_size: 4
+  sleep_seconds: 8            # pausa entre lotes (evita bloqueos)
+  max_consecutive_failures: 3 # si Google bloquea, se corta y se marca la fuente como parcial
+
+# Confianza base por fuente (0-1). Se ajusta por cantidad de puntos.
+confidence:
+  keyword_planner: 0.9
+  google_trends: 0.6
+  pinterest: 0.6
+  instagram: 0.5
+  tiktok: 0.4
+  youtube: 0.4
+  ga4: 0.9
+  autocomplete: 0.3
+
+# Pesos del score de oportunidad (suman 100)
+scoring_weights:
+  growth: 25
+  volume: 15
+  relevance: 20
+  commercial: 15
+  novelty: 10
+  persistence: 10
+  saturation: 5               # se invierte: más saturación, menos puntos
+
+thresholds:
+  viral_spike_ratio: 3.0
+  viral_max_persistence: 0.4
+  decline_mom: -20
+  decline_g90: -20
+  consolidated_min_volume: 5000
+  consolidated_min_index: 40
+  consolidated_min_persistence: 0.7
+  consolidated_max_abs_mom: 30
+  emerging_g90: 50
+  emerging_mom: 40
+  min_points_for_alert: 6
+
+alerts:
+  min_score: 75
+  min_growth_pct: 100
+  allowed_types: [emergente, viral]
+  max_per_week: 2
+  cooldown_days: 28
+  source_stale_days: 4        # alerta de salud si una fuente no responde en estos días
+
+discovery:
+  min_sightings: 3            # veces que debe aparecer un término nuevo...
+  min_days: 2                 # ...en al menos estos días distintos para sumarse al universo
+  default_relevance: 0.3
+
+listening:                   # consultas de marca; los competidores salen de config/competitors.yaml
+  own: ["Cremas Caviahue", "Caviahue agua termal", "Caviahue crema facial", "Caviahue opiniones", "Laboratorios Copahue"]

@@ -1,0 +1,14 @@
+# Marcas competidoras. Completá 'instagram' con el usuario de la cuenta ARGENTINA de cada marca
+# (sin @). Si queda vacío, esa marca no se mide en Instagram pero sí en búsquedas.
+brands:
+  - {name: "vichy",          instagram: ""}
+  - {name: "la roche posay", instagram: ""}
+  - {name: "isdin",          instagram: ""}
+  - {name: "the ordinary",   instagram: ""}
+  - {name: "acf",            instagram: ""}
+own_instagram: ""            # usuario de Cremas Caviahue (sin @)
+pharmacies:                  # exploratorio; completar 'domain' y verificar robots.txt con el chequeo
+  - {name: "farmacity",  domain: ""}
+  - {name: "farmaonline", domain: ""}
+  - {name: "farmalider", domain: ""}
+  - {name: "selma",      domain: ""}

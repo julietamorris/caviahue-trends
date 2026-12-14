@@ -1,0 +1,7 @@
+__pycache__/
+.pytest_cache/
+data_demo/
+site_demo/
+site/
+out/
+*.pyc

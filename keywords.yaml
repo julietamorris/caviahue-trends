@@ -1,0 +1,573 @@
+# Universo de keywords. Campos: t=término, c=categoría (A ingredientes, B necesidades, C productos,
+# D tendencias, E marcas, F descubiertas), r=relevancia para la marca 0-1, a=activos, k=tipos de producto,
+# n=necesidades (se usan para mapear a productos del catálogo automáticamente), i=intención (t transaccional,
+# i informacional), p=prioritaria (entra en el monitoreo diario de Google Trends), h=handles explícitos.
+# Podés editar este archivo sin tocar código. Las keywords descubiertas se guardan aparte (data/discovered.csv).
+# l=producto en lanzamiento que responde a la keyword (aún no está en el catálogo exportado).
+keywords:
+- t: agua termal
+  c: A
+  r: 1.0
+  a: [agua termal]
+  k: [agua termal, bruma]
+  i: t
+  p: true
+- t: agua termal volcánica
+  c: A
+  r: 1.0
+  a: [agua termal]
+  k: [agua termal]
+  i: t
+- t: ácido hialurónico
+  c: A
+  r: 0.9
+  a: [acido hialuronico]
+  k: [serum]
+  n: [hidratacion]
+  i: t
+  p: true
+- t: niacinamida
+  c: A
+  r: 0.9
+  a: [niacinamida]
+  k: [serum]
+  n: [manchas, acne]
+  i: t
+  p: true
+- t: vitamina c
+  c: A
+  r: 0.9
+  a: [vitamina c]
+  k: [serum]
+  n: [luminosidad, manchas]
+  i: t
+  p: true
+- t: retinal
+  c: A
+  r: 0.8
+  a: [retinal]
+  k: [serum]
+  n: [arrugas]
+  i: t
+  p: true
+- t: retinol
+  c: A
+  r: 0.6
+  a: [retinal, retinol]
+  k: [serum]
+  n: [arrugas]
+  i: t
+  p: true
+- t: péptidos
+  c: A
+  r: 0.5
+  a: [peptidos]
+  k: [contorno de ojos]
+  n: [arrugas, firmeza]
+  i: i
+- t: provitamina b5
+  c: A
+  r: 0.7
+  a: [provitamina b5]
+  k: [serum]
+  n: [hidratacion]
+  i: i
+- t: pantenol
+  c: A
+  r: 0.6
+  a: [provitamina b5]
+  k: [serum]
+  n: [barrera cutanea]
+  i: i
+- t: vitamina e
+  c: A
+  r: 0.5
+  a: [vitamina e]
+  i: i
+- t: aloe vera
+  c: A
+  r: 0.5
+  a: [aloe]
+  n: [piel sensible]
+  i: i
+- t: manzanilla
+  c: A
+  r: 0.4
+  a: [manzanilla]
+  n: [piel sensible]
+  i: i
+- t: urea
+  c: A
+  r: 0.6
+  a: [urea]
+  k: [cuerpo, manos]
+  n: [hidratacion]
+  i: t
+  p: true
+- t: centella asiática
+  c: A
+  r: 0.6
+  a: [centella]
+  n: [piel sensible, barrera cutanea]
+  i: i
+  p: true
+- t: cbd skincare
+  c: A
+  r: 0.5
+  a: [cbd]
+  n: [acne]
+  i: i
+- t: cafeína contorno de ojos
+  c: A
+  r: 0.5
+  a: [cafeina]
+  k: [contorno de ojos]
+  n: [ojeras]
+  i: t
+- t: vitamina k ojeras
+  c: A
+  r: 0.6
+  a: [vitamina k]
+  k: [contorno de ojos]
+  n: [ojeras]
+  i: t
+- t: zinc skincare
+  c: A
+  r: 0.4
+  a: [zinc]
+  n: [acne]
+  i: i
+- t: fango termal
+  c: A
+  r: 0.8
+  a: [fango]
+  k: [fango]
+  i: t
+- t: coenzima q10
+  c: A
+  r: 0.3
+  a: [coenzima q10]
+  n: [arrugas]
+  i: i
+- t: escualano
+  c: A
+  r: 0.4
+  a: [escualano]
+  n: [hidratacion]
+  i: i
+- t: pdrn
+  c: A
+  r: 0.7
+  a: [pdrn]
+  k: [crema facial]
+  n: [arrugas, firmeza]
+  i: i
+  p: true
+  l: Crema facial con PDRN (lanzamiento)
+- t: ácido ferúlico
+  c: A
+  r: 0.2
+  k: [serum]
+  n: [manchas]
+  i: i
+- t: antioxidantes piel
+  c: A
+  r: 0.5
+  a: [vitamina c, vitamina e]
+  k: [serum]
+  n: [luminosidad]
+  i: i
+- t: arrugas
+  c: B
+  r: 0.8
+  k: [crema facial, serum, contorno de ojos]
+  n: [arrugas]
+  i: i
+  p: true
+- t: manchas en la piel
+  c: B
+  r: 0.7
+  a: [vitamina c, niacinamida]
+  k: [serum, protector solar]
+  n: [manchas]
+  i: i
+  p: true
+- t: hiperpigmentación
+  c: B
+  r: 0.6
+  a: [vitamina c, niacinamida]
+  k: [serum]
+  n: [manchas]
+  i: i
+- t: piel deshidratada
+  c: B
+  r: 0.8
+  a: [acido hialuronico]
+  k: [serum, crema facial]
+  n: [hidratacion]
+  i: i
+- t: piel seca
+  c: B
+  r: 0.9
+  a: [acido hialuronico]
+  k: [crema facial]
+  n: [hidratacion]
+  i: i
+  p: true
+- t: piel grasa
+  c: B
+  r: 0.8
+  a: [niacinamida, zinc]
+  k: [limpieza, serum]
+  n: [acne]
+  i: i
+  p: true
+- t: piel mixta
+  c: B
+  r: 0.7
+  a: [niacinamida]
+  k: [crema facial, limpieza]
+  n: [acne, hidratacion]
+  i: i
+  p: true
+- t: piel sensible
+  c: B
+  r: 1.0
+  a: [manzanilla, aloe]
+  k: [crema facial, agua termal]
+  n: [piel sensible]
+  i: i
+  p: true
+- t: rosácea
+  c: B
+  r: 0.5
+  a: [aloe]
+  k: [crema facial]
+  n: [piel sensible]
+  i: i
+- t: acné
+  c: B
+  r: 0.7
+  a: [niacinamida, zinc]
+  k: [limpieza, serum]
+  n: [acne]
+  i: i
+  p: true
+- t: poros dilatados
+  c: B
+  r: 0.5
+  a: [niacinamida]
+  k: [serum]
+  n: [acne]
+  i: i
+- t: luminosidad piel
+  c: B
+  r: 0.8
+  a: [vitamina c]
+  k: [serum]
+  n: [luminosidad]
+  i: i
+- t: barrera cutánea
+  c: B
+  r: 0.9
+  a: [provitamina b5]
+  k: [crema facial]
+  n: [barrera cutanea]
+  i: i
+  p: true
+- t: pérdida de firmeza
+  c: B
+  r: 0.7
+  a: [peptidos]
+  k: [crema facial, contorno de ojos]
+  n: [firmeza]
+  i: i
+- t: envejecimiento de la piel
+  c: B
+  r: 0.7
+  k: [crema facial, serum]
+  n: [arrugas, firmeza]
+  i: i
+- t: ojeras
+  c: B
+  r: 0.8
+  a: [vitamina k, cafeina]
+  k: [contorno de ojos]
+  n: [ojeras]
+  i: t
+  p: true
+  l: Contorno de ojos Mineral Face AH (lanzamiento)
+- t: piel madura
+  c: B
+  r: 0.8
+  k: [crema facial]
+  n: [arrugas, firmeza, piel madura]
+  i: i
+  p: true
+- t: piel atópica
+  c: B
+  r: 0.4
+  a: [urea]
+  k: [cuerpo]
+  n: [piel sensible]
+  i: i
+- t: estrías
+  c: B
+  r: 0.3
+  k: [cuerpo]
+  n: [firmeza]
+  i: i
+- t: serum facial
+  c: C
+  r: 0.9
+  k: [serum]
+  i: t
+  p: true
+- t: crema facial
+  c: C
+  r: 1.0
+  k: [crema facial]
+  i: t
+  p: true
+- t: contorno de ojos
+  c: C
+  r: 1.0
+  k: [contorno de ojos]
+  n: [ojeras]
+  i: t
+  p: true
+  l: Contorno de ojos Mineral Face AH (lanzamiento)
+- t: agua micelar
+  c: C
+  r: 0.9
+  k: [limpieza]
+  n: [limpieza]
+  i: t
+  p: true
+- t: limpiador facial
+  c: C
+  r: 0.8
+  k: [limpieza]
+  n: [limpieza]
+  i: t
+- t: gel de limpieza facial
+  c: C
+  r: 0.8
+  k: [limpieza]
+  n: [limpieza]
+  i: t
+- t: protector solar facial
+  c: C
+  r: 1.0
+  k: [protector solar]
+  n: [proteccion solar]
+  i: t
+  p: true
+- t: protector solar con color
+  c: C
+  r: 0.5
+  k: [protector solar]
+  n: [proteccion solar]
+  i: t
+- t: protector solar fluido
+  c: C
+  r: 0.9
+  k: [protector solar]
+  n: [proteccion solar]
+  i: t
+  p: true
+  l: Protector solar facial fluido (lanzamiento)
+- t: protector solar pediátrico
+  c: C
+  r: 0.7
+  k: [protector solar]
+  n: [proteccion solar]
+  i: t
+- t: bruma facial
+  c: C
+  r: 0.9
+  a: [agua termal]
+  k: [bruma]
+  n: [hidratacion]
+  i: t
+  p: true
+- t: tónico facial
+  c: C
+  r: 0.7
+  k: [tonico]
+  n: [hidratacion]
+  i: t
+- t: crema hidratante
+  c: C
+  r: 0.9
+  k: [crema facial]
+  n: [hidratacion]
+  i: t
+  p: true
+- t: crema antiage
+  c: C
+  r: 0.9
+  k: [crema facial]
+  n: [arrugas]
+  i: t
+  p: true
+- t: crema de manos
+  c: C
+  r: 0.5
+  a: [urea]
+  k: [manos]
+  n: [hidratacion]
+  i: t
+- t: crema corporal
+  c: C
+  r: 0.5
+  a: [urea]
+  k: [cuerpo]
+  n: [hidratacion]
+  i: t
+- t: skincare hombre
+  c: C
+  r: 0.5
+  k: [crema facial]
+  i: t
+- t: mascarilla facial
+  c: C
+  r: 0.5
+  a: [fango]
+  k: [fango]
+  i: t
+- t: skincare
+  c: D
+  r: 0.9
+  k: [serum, crema facial]
+  i: i
+  p: true
+- t: rutina de skincare
+  c: D
+  r: 0.9
+  k: [kit, serum, crema facial, limpieza]
+  i: i
+  p: true
+- t: rutina de skincare para piel madura
+  c: D
+  r: 0.8
+  k: [kit, crema facial]
+  n: [piel madura, arrugas]
+  i: i
+- t: skin cycling
+  c: D
+  r: 0.5
+  a: [retinal]
+  k: [serum]
+  i: i
+- t: cosmética natural
+  c: D
+  r: 0.6
+  a: [agua termal]
+  k: [agua termal]
+  i: i
+  p: true
+- t: dermocosmética
+  c: D
+  r: 1.0
+  a: [agua termal]
+  k: [crema facial, serum]
+  i: i
+  p: true
+- t: skincare minimalista
+  c: D
+  r: 0.6
+  k: [kit, crema facial]
+  i: i
+- t: cosmética científica
+  c: D
+  r: 0.5
+  k: [serum]
+  i: i
+- t: doble limpieza
+  c: D
+  r: 0.7
+  k: [limpieza, kit]
+  n: [limpieza]
+  i: i
+- t: rutina antiage
+  c: D
+  r: 0.8
+  k: [kit, crema facial, serum]
+  n: [arrugas]
+  i: i
+- t: skincare coreano
+  c: D
+  r: 0.3
+  k: [serum]
+  i: i
+- t: glass skin
+  c: D
+  r: 0.4
+  a: [acido hialuronico]
+  k: [serum]
+  n: [luminosidad]
+  i: i
+- t: skincare con ingredientes naturales
+  c: D
+  r: 0.6
+  a: [agua termal, aloe, manzanilla]
+  k: [agua termal]
+  i: i
+- t: cuidado de la piel en verano
+  c: D
+  r: 0.7
+  k: [protector solar, bruma]
+  n: [proteccion solar]
+  i: i
+- {t: vichy, c: E, r: 0.5, i: i}
+- {t: la roche posay, c: E, r: 0.5, i: i}
+- t: isdin
+  c: E
+  r: 0.5
+  k: [protector solar]
+  i: i
+- t: the ordinary
+  c: E
+  r: 0.5
+  k: [serum]
+  i: i
+- {t: acf, c: E, r: 0.5, i: i}
+- t: cicaplast
+  c: E
+  r: 0.4
+  a: [centella]
+  k: [crema facial]
+  n: [piel sensible]
+  i: i
+- t: effaclar
+  c: E
+  r: 0.4
+  k: [limpieza]
+  n: [acne]
+  i: i
+- t: anthelios
+  c: E
+  r: 0.4
+  k: [protector solar]
+  n: [proteccion solar]
+  i: i
+- t: mineral 89
+  c: E
+  r: 0.4
+  a: [acido hialuronico]
+  k: [serum]
+  n: [hidratacion]
+  i: i
+- t: liftactiv
+  c: E
+  r: 0.4
+  k: [serum]
+  n: [arrugas]
+  i: i
+- t: fusion water
+  c: E
+  r: 0.4
+  k: [protector solar]
+  n: [proteccion solar]
+  i: i

@@ -1,0 +1,79 @@
+# Biblioteca de ángulos por tipo de keyword y canal. Variables: {kw} keyword, {prod} producto principal,
+# {prod2} segundo producto (o el mismo), {activo} activo asociado, {origen} frase de origen termal.
+# Guardarraíl de comunicación: sin promesas milagrosas ni médicas. Validar claims con las fichas técnicas.
+banned_patterns: ["milagro", "cura ", "curar", "garantiza", "100% efectiv", "elimina", "borra ", "rejuvenece", "para siempre", "sin efectos secundarios"]
+origen: "con agua termal de Copahue/Caviahue, que nace de un volcán activo de la Patagonia"
+types:
+  ingrediente:
+    seo:
+      - "Sumar '{kw}' en el título, H1 y descripción de {prod}; crear una sección 'qué es {kw} y para qué se usa' en la ficha."
+      - "Artículo de blog: '{kw}: qué es, cómo usarlo en tu rutina y con qué combinarlo' enlazando a {prod} y {prod2}."
+    organico:
+      - "Reel educativo 'Qué hace el {kw} en tu piel' (30 s, 1 idea por video) mostrando {prod} en la rutina."
+      - "Carrusel 'Mitos y verdades sobre {kw}' con tono informativo y sin promesas absolutas."
+    ads:
+      - "Anuncio de producto con el ángulo '{kw} + {origen}' para {prod}; audiencia con interés en skincare y rutinas."
+    email:
+      - "Campaña educativa 'Todo sobre {kw}' recomendando {prod}; segmento: compradoras de hidratación o antiage."
+    comercial:
+      - "Evaluar combo {prod} + {prod2} como 'rutina con {kw}'; revisar si el catálogo cubre la demanda de {kw}."
+  necesidad:
+    seo:
+      - "Landing o colección 'Para {kw}' con los productos que responden a esa necesidad ({prod}, {prod2}) y preguntas frecuentes."
+      - "Preguntas frecuentes para blog y fichas: '¿Qué rutina ayuda con {kw}?', '¿Cada cuánto usar {prod}?'."
+    organico:
+      - "Serie de Reels 'Rutina para {kw}' paso a paso con {prod}; gancho: la pregunta que se hace la usuaria."
+      - "Contenido UGC: pedir a clientas que muestren cómo integran {prod} a su rutina por {kw}."
+    ads:
+      - "Punto de entrada por necesidad: anuncio que arranca con el problema '{kw}' y presenta {prod}."
+    email:
+      - "Email 'Rutina para {kw}' con {prod} y {prod2}; segmentar por tipo de piel declarado o compras previas."
+    comercial:
+      - "Cross-selling: ofrecer {prod2} junto a {prod} en el carrito para '{kw}'."
+  producto:
+    seo:
+      - "Optimizar categoría y fichas con '{kw}': título, meta descripción y texto alternativo de imágenes de {prod}."
+      - "Guía de compra: 'Cómo elegir {kw}' enlazando a {prod} y {prod2}."
+    organico:
+      - "Reel comparativo de texturas y modo de uso de {prod} (sin comparar con marcas por nombre)."
+      - "Tutorial 'Cómo usar {kw} en tu rutina de mañana y de noche'."
+    ads:
+      - "Campaña de catálogo/búsqueda con '{kw}' como keyword; creatividad con {prod} y su origen termal."
+    email:
+      - "Destacado de '{kw}' en el newsletter con {prod}; segmento: visitantes de la categoría."
+    comercial:
+      - "Revisar stock, precio y packs de {prod} ante el interés creciente en '{kw}'."
+  tendencia:
+    seo:
+      - "Artículo 'Qué es {kw} y cómo adaptarlo a tu piel' con enfoque dermocosmético; enlazar a {prod}."
+    organico:
+      - "Reel 'Probamos {kw} con productos de Caviahue' mostrando {prod}; aclarar que cada piel es distinta."
+      - "Explicar la tendencia en 3 pasos simples y su relación con el agua termal."
+    ads:
+      - "Anuncio de contenido educativo sobre '{kw}' con remarketing a quienes miraron {prod}."
+    email:
+      - "Newsletter 'Qué es {kw}' con una rutina armada con {prod} y {prod2}."
+    comercial:
+      - "Armar un kit temático '{kw}' con {prod} y {prod2} si la tendencia se sostiene 8 semanas."
+  marca:
+    seo:
+      - "Contenido de comparación de categoría sin nombrar marcas en el título; apuntar a la necesidad que la marca comunica."
+    organico:
+      - "Responder con prueba de origen: mostrar en contenido lo que una marca 'termal' sin origen no puede mostrar."
+    ads:
+      - "Evaluar keywords de categoría (no de marca) vinculadas a lo que impulsa '{kw}'."
+    email:
+      - "Sin acción de email salvo que el tema se repita en consultas de clientes."
+    comercial:
+      - "Registrar qué productos y ángulos impulsa '{kw}' y detectar espacios donde Caviahue puede diferenciarse."
+  nueva:
+    seo:
+      - "Monitorear '{kw}' 4 semanas antes de crear contenido; anotar preguntas frecuentes asociadas."
+    organico:
+      - "Probar un contenido liviano (historia o Reel corto) sobre '{kw}' para medir interés."
+    ads:
+      - "Sin inversión por ahora; observar volumen y consistencia."
+    email:
+      - "Sin acción por ahora."
+    comercial:
+      - "Anotar la necesidad detrás de '{kw}' como insumo para desarrollo de producto."
