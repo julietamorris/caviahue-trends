@@ -1,0 +1,45 @@
+name: Informe semanal y mensual
+# Lunes 12:00 UTC = 09:00 en Argentina. El mensual sale el primer lunes de cada mes.
+on:
+  schedule:
+    - cron: "0 12 * * 1"
+  workflow_dispatch:
+    inputs:
+      kind:
+        description: "weekly o monthly (manual)"
+        default: weekly
+concurrency:
+  group: trends-data
+  cancel-in-progress: false
+permissions:
+  contents: write
+jobs:
+  report:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      PYTHONPATH: src
+      SMTP_USER: ${{ secrets.SMTP_USER }}
+      SMTP_PASSWORD: ${{ secrets.SMTP_PASSWORD }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: Informe semanal
+        if: github.event_name == 'schedule' || github.event.inputs.kind == 'weekly'
+        run: python -m trends report --kind weekly
+      - name: Informe mensual (primer lunes del mes o ejecución manual)
+        if: github.event_name == 'schedule' || github.event.inputs.kind == 'monthly'
+        run: |
+          if [ "${{ github.event.inputs.kind }}" = "monthly" ] || [ "$(date -u +%d)" -le 7 ]; then python -m trends report --kind monthly; fi
+      - name: Guardar instantáneas de informes
+        run: |
+          git config user.name "caviahue-trends-bot"
+          git config user.email "bot@users.noreply.github.com"
+          git add data
+          git diff --cached --quiet || git commit -m "informes $(date -u +%F)"
+          git pull --rebase --autostash
+          git push
